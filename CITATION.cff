@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: If you use this software or the released artifacts, cite the paper.
+type: software
+title: Embodied Intelligence for Spectrum Map Construction in Low-Altitude Wireless
+  Networks
+authors:
+- family-names: Liang
+  given-names: Hongtao
+  affiliation: College of Electronic and Information Engineering, Nanjing University
+    of Aeronautics and Astronautics
+- family-names: Wan
+  given-names: Yiyao
+  affiliation: College of Electronic and Information Engineering, Nanjing University
+    of Aeronautics and Astronautics
+- family-names: Ji
+  given-names: Jiahuan
+  affiliation: College of Artificial Intelligence, Nanjing University of Aeronautics
+    and Astronautics
+- family-names: Meng
+  given-names: Lingda
+  affiliation: College of Electronic and Information Engineering, Nanjing University
+    of Aeronautics and Astronautics
+- family-names: Zhou
+  given-names: Fuhui
+  affiliation: College of Artificial Intelligence, Nanjing University of Aeronautics
+    and Astronautics
+- family-names: Wu
+  given-names: Qihui
+  affiliation: College of Electronic and Information Engineering, Nanjing University
+    of Aeronautics and Astronautics
+url: https://lht-research.github.io/ecdnet/
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/lht-research/ECDNet
+preferred-citation:
+  type: article
+  title: Embodied Intelligence for Spectrum Map Construction in Low-Altitude Wireless
+    Networks
+  authors:
+  - family-names: Liang
+    given-names: Hongtao
+  - family-names: Wan
+    given-names: Yiyao
+  - family-names: Ji
+    given-names: Jiahuan
+  - family-names: Meng
+    given-names: Lingda
+  - family-names: Zhou
+    given-names: Fuhui
+  - family-names: Wu
+    given-names: Qihui
+  journal: arXiv preprint arXiv:2611.32799
+  year: 2026
+  doi: 10.48550/arXiv.2611.32799
+  url: https://arxiv.org/abs/2611.32799

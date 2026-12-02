@@ -1,0 +1,134 @@
+{
+  "double_free_fixed_weak/sample_000000.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 1.3429598808288574
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 0.7584367394447327,
+      "final": 0.836514413356781
+    }
+  },
+  "double_free_fixed_weak/sample_000001.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 0.9758065342903137
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.2635129690170288,
+      "final": 1.448602318763733
+    }
+  },
+  "double_obstacles_layout_a/sample_000000.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 1.2299580574035645
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.3771995306015015,
+      "final": 1.4564228057861328
+    }
+  },
+  "double_obstacles_layout_a/sample_000001.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 0.9473896622657776
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.3892626762390137,
+      "final": 2.4909565448760986
+    }
+  },
+  "double_obstacles_layout_b/sample_000000.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 2.37721848487854
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.5764086246490479,
+      "final": 2.342935562133789
+    }
+  },
+  "double_obstacles_layout_b/sample_000001.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 1.8882243633270264
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.8783379793167114,
+      "final": 1.9273022413253784
+    }
+  },
+  "single_free_full_grid/sample_000000.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 6.871967315673828
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 0.6101390719413757,
+      "final": 1.8701688051223755
+    }
+  },
+  "single_free_full_grid/sample_000001.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 1.5579296350479126
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 0.9139455556869507,
+      "final": 1.5057590007781982
+    }
+  },
+  "single_obstacles_three_rects/sample_000000.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 1.9895466566085815
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.040962815284729,
+      "final": 1.0601168870925903
+    }
+  },
+  "single_obstacles_three_rects/sample_000001.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 0.9220448136329651
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.6218544244766235,
+      "final": 1.6490081548690796
+    }
+  },
+  "single_obstacles_two_rects/sample_000000.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 2.2095069885253906
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.2347458600997925,
+      "final": 1.2953938245773315
+    }
+  },
+  "single_obstacles_two_rects/sample_000001.npz": {
+    "spiral_db": {
+      "41": {
+        "ecdnet": 1.749692440032959
+      }
+    },
+    "closed_loop_db": {
+      "minimum": 1.3860323429107666,
+      "final": 1.644242763519287
+    }
+  }
+}

@@ -1,0 +1,16 @@
+cognitive:
+  interpolation: linear
+
+environment:
+  max_steps: 205
+  mask_window: 4
+  mask_threshold: 0.75
+  coverage_target: null
+
+model:
+  patch_sizes: [5, 9, 13]
+  input_channels: 9
+  aux_dim: 14
+  hidden_dim: 256
+  use_gru: false
+  action_dim: 4

@@ -1,0 +1,19 @@
+{
+  "files": {
+    "cognition.pt": {
+      "sha256": "b160f33ee7b2e8d793d96f953ed5939b7dbf6060db4c2531c1e4c8829112c670",
+      "size_bytes": 217171147
+    },
+    "stage1.pt": {
+      "sha256": "c94be1e0bc44218b38e4de76bf79669705816ffa19836051071d9070905b7553",
+      "size_bytes": 6555421
+    },
+    "stage2.pt": {
+      "sha256": "ad7867b3a0bc6e08b11aed3e206bdca3a4f15c9396423811836dba25ec974efa",
+      "size_bytes": 369357
+    }
+  },
+  "archive": {
+    "filename": "ECDNet_weights_v1.0.0.zip"
+  }
+}

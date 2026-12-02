@@ -1,0 +1,7 @@
+weights/*.pt
+__pycache__/
+*.py[cod]
+
+.venv/
+
+demo_maps/
