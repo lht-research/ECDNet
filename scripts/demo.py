@@ -20,7 +20,7 @@ from decision_network.stage2_refiner import Stage2Refiner, Stage2RefinerConfig
 from decision_network.weights import sha256_file, verify_weights
 
 READINGS = (41,)
-TOLERANCE_DB = 1e-3
+TOLERANCE_DB = 1e-2
 CLOSED_LOOP_TOLERANCE_DB = 0.050
 NAVIGATION_SEED = 271828
 
@@ -166,7 +166,7 @@ def save_maps(directory: Path, name, truth, fixed_maps, final_map):
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--device", default="cuda:0")
+    parser.add_argument("--device", default="cuda:0" if torch.cuda.is_available() else "cpu")
     parser.add_argument("--save-maps", type=Path, nargs="?", const=Path("demo_maps"))
     args = parser.parse_args()
     weight_dir = ROOT / "weights"

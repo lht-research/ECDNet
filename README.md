@@ -33,6 +33,12 @@ python scripts/download_weights.py
 python scripts/demo.py
 ```
 
+Python 3.10 or later is required. A GPU is optional, and on a CPU the demo runs all 12 demonstration scenes in a few minutes. The experiments in the paper used PyTorch 2.0.1, and the released code has been verified with PyTorch 2.7.1.
+
+## Dataset
+
+The simulation training and validation maps used in the paper are publicly available. See [DATASET.md](DATASET.md) for the download link and the data format.
+
 ## Citation
 
 ```bibtex
